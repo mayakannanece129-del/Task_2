@@ -1,0 +1,6 @@
+{
+  "name": "ChurnLens — Telecom Customer Churn Analysis",
+  "description": "Interactive telecom customer churn analytics, pivot tables, driver breakdown, and data-backed retention strategy workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
