@@ -1,0 +1,2 @@
+IMPORTANT DATASET NOTE
+The Task 2 analysis notebook expects the original source file named telecom_customers.csv in the same folder. The saved submission archive contains the cleaned dataset, notebook, workbook, report, and four charts, but the original telecom_customers.csv was not present in the available saved files. Download it from the VirtualWorks Task 2 Project files page and place it beside the notebook before re-running the notebook. The existing report/workbook results are based on 7,043 records.
